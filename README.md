@@ -30,12 +30,12 @@ instruction, input, output, lalu dibagi 85% train, 5% validasi, 10% test.
 2. `streamlit run MainStreamlit_Kelas_NamaKEL.py`
 
 ## Link
-- Aplikasi: (diisi setelah deploy)
-- Model: (diisi setelah upload ke Hugging Face)
+- Aplikasi: -
+- Model: -
 
 ## Hasil
-- Train/validation loss: (diisi)
-- Rata-rata skor (0–5): (diisi)
+- Train/validation loss: -
+- Rata-rata skor (0–5): -
 
 ## Keterbatasan
 GPT-2 dilatih terutama dengan bahasa Inggris, sehingga jawaban bahasa
